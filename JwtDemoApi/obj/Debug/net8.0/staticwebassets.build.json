@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "4NJ3R8eLz0YgFTAxE+UVuzYve8BGuKMA3rwOzVOh/Zw=",
+  "Source": "JwtDemoApi",
+  "BasePath": "_content/JwtDemoApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
